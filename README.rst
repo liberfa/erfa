@@ -129,7 +129,8 @@ Building and installing ERFA
 To build and install a released version of ERFA in your OS's standard
 location, you need to install `meson <https://mesonbuild.com/Getting-meson.html>`_
 and `ninja <https://ninja-build.org/>`_. On Debian-based OSes, these
-can be installed with ``apt install meson``.
+can be installed with ``apt install meson``. On openSUSE, these can be
+installed with ``zypper install meson``.
 
 Then, simply do::
 
