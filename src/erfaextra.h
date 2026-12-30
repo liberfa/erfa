@@ -28,35 +28,35 @@ extern "C" {
 
 /*
 ** Returns the package version
-** as defined in configure.ac
+** as configured by meson.build or configure.ac
 ** in string format
 */
 const char* eraVersion(void);
 
 /*
 ** Returns the package major version
-** as defined in configure.ac
+** as configured by meson.build or configure.ac
 ** as integer
 */
 int eraVersionMajor(void);
 
 /*
 ** Returns the package minor version
-** as defined in configure.ac
+** as configured by meson.build or configure.ac
 ** as integer
 */
 int eraVersionMinor(void);
 
 /*
 ** Returns the package micro version
-** as defined in configure.ac
+** as configured by meson.build or configure.ac
 ** as integer
 */
 int eraVersionMicro(void);
 
 /*
-** Returns the orresponding SOFA version
-** as defined in configure.ac
+** Returns the corresponding SOFA version
+** as configured by meson.build or configure.ac
 ** in string format
 */
 const char* eraSofaVersion(void);
